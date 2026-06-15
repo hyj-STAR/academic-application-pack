@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Application Pack"
+  short_description: "Build resumes and academic defense decks"
+  default_prompt: "Use $academic-application-pack to turn my profile materials into a polished resume and defense introduction PPT."

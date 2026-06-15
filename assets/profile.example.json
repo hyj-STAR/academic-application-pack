@@ -1,0 +1,63 @@
+{
+  "name": "张三",
+  "name_en": "San Zhang",
+  "target": {
+    "mode": "both",
+    "program": "Computer Science",
+    "direction": "AI for Education",
+    "schools": ["Target University"],
+    "professors": ["Prof. Example"],
+    "deadline": "2026-09"
+  },
+  "contact": {
+    "email": "name@example.com",
+    "phone": "+86 13800000000",
+    "city": "Shanghai",
+    "website": "https://example.com"
+  },
+  "education": [
+    {
+      "school": "XX University",
+      "degree": "B.Eng.",
+      "major": "Computer Science and Technology",
+      "start": "2022.09",
+      "end": "2026.06",
+      "gpa": "3.85/4.00",
+      "rank": "2/120",
+      "courses": ["Machine Learning", "Data Structures", "Algorithms"]
+    }
+  ],
+  "research": [
+    {
+      "title": "Adaptive Learning Recommendation Research",
+      "role": "Research Assistant",
+      "advisor": "Prof. Example",
+      "period": "2024.03-2025.01",
+      "summary": "Studied sequence modeling methods for personalized exercise recommendation.",
+      "highlights": [
+        "Implemented a transformer baseline and evaluated it on a 50k-interaction dataset.",
+        "Built ablation experiments for feature design and temporal context."
+      ],
+      "outcome": "Manuscript in preparation"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Course Assistant Agent",
+      "role": "Lead developer",
+      "period": "2024",
+      "summary": "Built a retrieval-augmented assistant for course Q&A.",
+      "tech": ["Python", "FastAPI", "RAG"],
+      "highlights": ["Reduced repeated teaching-assistant questions by 35% in pilot use."]
+    }
+  ],
+  "publications": [],
+  "awards": ["National Scholarship, 2025"],
+  "internships": [],
+  "skills": ["Python", "PyTorch", "SQL", "LaTeX"],
+  "languages": [
+    {"name": "English", "score": "CET-6 610 / TOEFL 105"}
+  ],
+  "leadership": ["Academic peer mentor"],
+  "self_summary": "Interested in trustworthy AI systems for education and human learning."
+}
